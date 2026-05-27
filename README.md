@@ -109,7 +109,7 @@ The salon owner now has a working AI system tuned to their actual business — n
 
 ## How this skill compares
 
-| | Generic ChatGPT | This skill (free) | [CLAWVR full version ($297)](https://clawvr.com) |
+| | Generic ChatGPT | This skill (free) | [CLAWVR full version ($49)](https://clawvr.com) |
 |---|---|---|---|
 | Vertical-specific vocabulary | ❌ | ✅ | ✅ |
 | Master prompt (paste-once setup) | ❌ | ✅ | ✅ |
@@ -120,7 +120,7 @@ The salon owner now has a working AI system tuned to their actual business — n
 | **ROI projections for your team size** | ❌ | ❌ | ✅ |
 | **Industry-specific playbooks** (no-show recovery, retention, reputation, etc.) | ❌ | ❌ | ✅ |
 
-The free version covers ~70% of what a typical small business owner needs. The paid version ($297 one-time, instant download) is the deeper-tuned version for owners who want everything pre-built without the [BRACKETS] to fill in themselves.
+The free version covers ~70% of what a typical small business owner needs. The paid version ($49 one-time, instant download) is the deeper-tuned version for owners who want everything pre-built without the [BRACKETS] to fill in themselves.
 
 **No subscription. No upsells. No bullshit.**
 
@@ -128,12 +128,12 @@ The free version covers ~70% of what a typical small business owner needs. The p
 
 ## Want the full version?
 
-[CLAWVR](https://clawvr.com) sells the productized version: $297 one-time, instant download, custom-tuned to your specific business in ~3 minutes of intake.
+[CLAWVR](https://clawvr.com) sells the productized version: $49 one-time, instant download, custom-tuned to your specific business in ~3 minutes of intake.
 
 Compare:
 - Hire an AI consultant: $5,000-$15,000 + weeks of meetings
 - DIY ChatGPT for 90 days: $0 + weeks of trial and error
-- **CLAWVR: $297 + 3 minutes of intake = 6-month-veteran AI in your business today**
+- **CLAWVR: $49 + 3 minutes of intake = 6-month-veteran AI in your business today**
 
 [Get yours →](https://clawvr.com)
 
@@ -158,6 +158,6 @@ If you build something useful on top of this skill, [tell us](mailto:hello@getcl
 
 ## Credits
 
-Built by [CLAWVR](https://clawvr.com) — a productized service that builds custom AI Operating Systems for small business owners at $297 one-time. We open-source the skeleton (this repo) and sell the deeply-customized version.
+Built by [CLAWVR](https://clawvr.com) — a productized service that builds custom AI Operating Systems for small business owners at $49 one-time. We open-source the skeleton (this repo) and sell the deeply-customized version.
 
 The mission: get useful AI into the hands of every small business owner in the country, regardless of whether they pay us.
