@@ -18,7 +18,7 @@ All free, MIT licensed, copy-paste-ready.
 
 ---
 
-## Supported verticals (21+ industries)
+## Supported verticals (25+ industries)
 
 | Vertical | Use case |
 |---|---|
@@ -36,7 +36,7 @@ All free, MIT licensed, copy-paste-ready.
 | **CPA / Accounting** | Solo CPAs, bookkeepers, small firms |
 | **General SMB** | Any small business — catch-all template |
 
-Plus 8 more verticals available as standalone GitHub Gists at [gist.github.com/Steffd415](https://gist.github.com/Steffd415).
+Plus 12 more verticals available as standalone GitHub Gists at [gist.github.com/Steffd415](https://gist.github.com/Steffd415) (Pet Grooming, Auto Repair, Tutoring, Lawn Care, Vet Clinic, Photographer, Fitness Studio, Insurance Agency, and more).
 
 ---
 
@@ -149,7 +149,7 @@ If you build something useful on top of this skill, [tell us](mailto:hello@getcl
 
 ## Related resources
 
-- **21 vertical GitHub Gists** with the full master prompts: [gist.github.com/Steffd415](https://gist.github.com/Steffd415)
+- **25 vertical GitHub Gists** with the full master prompts: [gist.github.com/Steffd415](https://gist.github.com/Steffd415)
 - **Master repo** indexing everything: [github.com/Steffd415/awesome-claude-prompts-for-smb](https://github.com/Steffd415/awesome-claude-prompts-for-smb)
 - **6 Custom GPTs** on OpenAI's GPT Store (links above)
 - **Blog content** on Dev.to, Medium, Substack (search "CLAWVR" or "Steff D")
